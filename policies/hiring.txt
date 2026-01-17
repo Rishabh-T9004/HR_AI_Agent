@@ -1,0 +1,94 @@
+§1.0 Hiring Philosophy
+Our hiring process aims to identify skilled, culturally aligned, and ethical candidates who can contribute to the organization’s long-term success.
+
+§1.1 Recruitment Channels
+Employees may be hired through:
+- Employee Referrals
+- Direct Applicants
+- Placement Agencies
+- Campus Hiring Programs
+
+§2.0 Referral Process
+§2.1 Submission
+Employees may refer candidates using the official “Employee Referral Portal”.
+Incomplete profiles will be rejected.
+
+§2.2 Screening
+Referred candidates undergo:
+1. Resume screening
+2. Phone screening
+3. Aptitude test (if applicable)
+
+§2.3 Referral Incentives
+- Incentives vary from ₹10,000–₹50,000 depending on role level.
+- Payouts occur only after candidate completes 90 days.
+
+§3.0 Aptitude Test
+§3.1 Eligibility
+Aptitude test is mandatory for fresher and early-career roles.
+
+§3.2 Evaluation
+The aptitude test evaluates:
+- Analytical reasoning 
+- Logical thinking 
+- Basic domain knowledge
+
+Candidates who fail aptitude are marked “Rejected” and cannot reapply for 6 months.
+
+§4.0 Interview Stages
+The interview process may include:
+- Technical Round 1
+- Technical Round 2
+- System Design (for mid‑senior roles)
+- Managerial Interview
+- HR Round
+
+§4.1 Technical Interview Guidelines
+Technical rounds evaluate:
+- Coding skills
+- Architecture understanding
+- Problem-solving
+- Domain competencies
+
+§4.2 HR Interview Guidelines
+HR interview evaluates:
+- Communication skills
+- Cultural fit
+- Compensation expectations
+- Notice period and joining readiness
+
+§5.0 Selection
+§5.1 Decision
+A candidate is marked "Selected" only after:
+- All interview rounds are cleared
+- Panel consensus is reached
+- Hiring manager approval is recorded
+
+§5.2 Offer Approval
+The HRBP generates a compensation proposal based on:
+- Internal salary parity
+- Budget guidelines
+- Candidate experience
+- Market benchmarks
+
+§5.3 Offer Stage
+After approval:
+- Offer letter is released
+- Joining date is mutually agreed
+- Candidate must complete documentation before onboarding
+
+§6.0 Rejection
+Candidates may be rejected due to:
+- Skill mismatch
+- Poor communication
+- Insufficient experience
+- Negative background verification
+- Assessment failure
+
+Rejected candidates receive closure communication within 72 hours.
+
+§7.0 Re‑Evaluation & Re‑Application
+Candidates may reapply after 90 days unless blacklisted for policy violations.
+
+§8.0 Confidentiality
+All recruitment information is confidential and must not be disclosed to unauthorized individuals.

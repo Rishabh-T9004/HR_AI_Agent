@@ -1,0 +1,29 @@
+§1.0 Compensation Structure
+CTC includes all fixed and variable components of salary.
+
+§1.1 Components
+- Base Pay
+- House Rent Allowance
+- Special Allowance
+- Bonuses
+- Statutory contributions
+
+§2.0 Bonus Policy
+Bonus depends on:
+- Performance rating
+- Company profits
+- Department performance
+
+§2.1 Variable Pay
+Paid annually or quarterly based on policy.
+
+§3.0 Salary Revision Rules
+Salary increments are linked to:
+- Appraisal ratings
+- Market trends
+- Internal parity
+- Budgetary approval
+
+§4.0 Pay Transparency
+Employees can request a breakdown of their compensation at any time.
+Unauthorized disclosure to peers is discouraged.

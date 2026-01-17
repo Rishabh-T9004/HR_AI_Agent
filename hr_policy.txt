@@ -1,0 +1,120 @@
+HR POLICY DOCUMENT — v1.0
+Source Name: "HR Policy"
+Last Updated: 2026-01-15
+----------------------------------------------------------------
+
+§1. GENERAL PRINCIPLES
+§1.1 Purpose
+All employees and managers must adhere to this policy to ensure fairness, transparency, and compliance across the employee lifecycle.
+
+§1.2 Scope
+This policy applies to all full-time employees unless specified otherwise for interns, contractors, or region-specific variations.
+
+§1.3 Definitions
+- "CTC" (Cost to Company): Total annual compensation including fixed and variable components.
+- "In-hand": Approximate monthly take-home after statutory deductions and applicable taxes.
+- "Appraisal": Annual performance and compensation review cycle.
+
+----------------------------------------------------------------
+§2. APPRAISAL & PERFORMANCE REVIEWS
+§2.1 Appraisal Cycle
+The standard appraisal cycle occurs once every 12 months for eligible employees. [Ref-ID: HR-APPR-12M]
+
+§2.2 Eligibility for Appraisal
+Employees become eligible for appraisal after completing 12 months from the confirmed date of joining, unless otherwise stated in their employment terms. [Ref-ID: HR-APPR-ELIG-12M]
+
+§2.3 Performance Inputs
+Appraisal outcomes consider performance ratings, goals achievement, manager feedback, and business outcomes. [Ref-ID: HR-APPR-INPUT]
+
+§2.4 Out-of-Cycle Adjustments
+Exceptional performance or role changes may be considered for out-of-cycle adjustments subject to budget approvals. [Ref-ID: HR-APPR-OOC]
+
+§2.5 Communication
+Appraisal decisions are formally communicated by HR and managers and recorded in the HRIS. [Ref-ID: HR-APPR-COMM]
+
+----------------------------------------------------------------
+§3. LEAVE POLICY
+§3.1 Annual Leave Allocation
+Full-time employees receive 14 paid leaves per calendar year. [Ref-ID: HR-LEAVE-ANNUAL-14]
+
+§3.2 Carry-Forward Policy
+Unused leaves may be carried forward to the next year, capped at a maximum of 21 days. [Ref-ID: HR-LEAVE-CF-21]
+
+§3.3 Leave Tracking
+Leave balances are tracked in the HRIS and visible to employees and managers. [Ref-ID: HR-LEAVE-TRACK]
+
+§3.4 Holidays and PTO
+Company-declared holidays are separate from the annual paid leave entitlement. [Ref-ID: HR-LEAVE-HOL]
+
+§3.5 Unplanned Absences
+Unplanned absences should be notified to the manager and recorded in the HRIS at the earliest. [Ref-ID: HR-LEAVE-UNPLANNED]
+
+----------------------------------------------------------------
+§4. REFERRAL POLICY
+§4.1 Who Can Refer
+All employees can refer candidates at any time. [Ref-ID: HR-REF-ELIG]
+
+§4.2 Referral Workflow
+Referred candidates follow the standard process: screening → interviews → HR discussion → offer decision. [Ref-ID: HR-REF-FLOW]
+
+§4.3 Referral Rewards
+Referral bonuses, where applicable, are governed by role-specific guidelines and are paid after the candidate completes the specified probation period. [Ref-ID: HR-REF-REWARD]
+
+----------------------------------------------------------------
+§5. COMPENSATION & CTC
+§5.1 CTC Composition
+CTC typically includes: Base Pay (Fixed), Allowances, Performance Bonus/Variable Pay, and Employer Contributions (e.g., PF). [Ref-ID: HR-CTC-COMP]
+
+§5.2 Indicative Ratios
+While exact splits vary by role and level, typical patterns may include:
+- Base Pay: ~70–80% of CTC
+- Performance Bonus/Variable: ~10–15% of CTC
+- Allowances (HRA/conveyance/others): remainder
+[Ref-ID: HR-CTC-RATIO]
+
+§5.3 In-hand Estimation
+Monthly in-hand is approximated as (Base/12 + Allowances/12 − Statutory Deductions − Taxes). Actual amounts vary by tax regime and exemptions. [Ref-ID: HR-CTC-INHAND]
+
+§5.4 Pay Communication
+CTC breakdowns are shared in offer letters and visible in the HRIS for employees. [Ref-ID: HR-CTC-COMM]
+
+----------------------------------------------------------------
+§6. EMPLOYMENT LIFECYCLE
+§6.1 Probation
+Where applicable, probation periods are typically 3–6 months and are communicated in the offer letter. [Ref-ID: HR-LIFE-PROB]
+
+§6.2 Confirmation
+Upon successful probation completion, confirmation is communicated in writing and recorded in HRIS. [Ref-ID: HR-LIFE-CONFIRM]
+
+§6.3 Notice Period
+Notice periods vary by level/function, typically 30–90 days, unless otherwise agreed in the employment contract. [Ref-ID: HR-LIFE-NOTICE]
+
+----------------------------------------------------------------
+§7. RECRUITMENT & INTERVIEWING
+§7.1 Interview Stages
+Standard engineering hiring may include: screening test, technical interviews, systems round, and HR round. [Ref-ID: HR-REC-STAGES]
+
+§7.2 Documentation
+Candidates must provide valid identity/address documentation as per compliance norms. [Ref-ID: HR-REC-DOC]
+
+§7.3 Background Verification
+Background verification is mandatory as per company policy and applicable law. [Ref-ID: HR-REC-BGV]
+
+----------------------------------------------------------------
+§8. CONDUCT & ATTENDANCE
+§8.1 Working Hours
+Standard working hours follow the company handbook and local regulations. [Ref-ID: HR-COND-HOURS]
+
+§8.2 Attendance
+Attendance must be recorded as per HRIS guidelines. [Ref-ID: HR-COND-ATT]
+
+§8.3 Code of Conduct
+Employees shall maintain professional conduct and adhere to the company’s code of ethics. [Ref-ID: HR-COND-CODE]
+
+----------------------------------------------------------------
+§9. DATA ACCESS & PRIVACY
+§9.1 Employee Records
+Employee data is stored confidentially, with access granted on a need-to-know basis. [Ref-ID: HR-PRIV-REC]
+
+§9.2 Policy Updates
+This document may be updated. The latest version supersedes prior versions. [Ref-ID: HR-PRIV-UPD]

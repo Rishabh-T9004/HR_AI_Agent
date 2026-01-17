@@ -1,0 +1,211 @@
+
+{
+  "employees": {
+    "Raju": {
+      "name": "Raju",
+      "email": "raju@example.com",
+      "role": "SDE",
+      "status": "Technical Interview Scheduled",
+      "pipeline_stage": 3,
+      "aptitude_mail_sent": true,
+      "leaves_left": 14,
+      "ctc": null,
+      "next_appraisal": null,
+      "interviews": [
+        {
+          "type": "Technical",
+          "start_ts": "2026-01-20 15:00",
+          "end_ts": "2026-01-20 16:00",
+          "interviewer": "Priya",
+          "status": "Scheduled",
+          "result": null
+        }
+      ],
+      "history": [
+        {
+          "stage": "Referred",
+          "at": "2026-01-12 10:15",
+          "details": { "note": "Candidate referred" }
+        },
+        {
+          "stage": "Aptitude Pending",
+          "at": "2026-01-12 10:20",
+          "details": { "email_sent": true }
+        },
+        {
+          "stage": "Aptitude Completed",
+          "at": "2026-01-14 11:00",
+          "details": { "passed": true }
+        },
+        {
+          "stage": "Technical Interview Scheduled",
+          "at": "2026-01-15 09:30",
+          "details": {
+            "interviewer": "Priya",
+            "start_ts": "2026-01-20 15:00",
+            "end_ts": "2026-01-20 16:00"
+          }
+        }
+      ]
+    },
+
+    "Tom": {
+      "name": "Tom",
+      "email": "tom@example.com",
+      "role": "SDE",
+      "status": "HR Interview Scheduled",
+      "pipeline_stage": 5,
+      "aptitude_mail_sent": true,
+      "leaves_left": 14,
+      "ctc": null,
+      "next_appraisal": null,
+      "interviews": [
+        {
+          "type": "Technical",
+          "start_ts": "2026-01-13 15:00",
+          "end_ts": "2026-01-13 16:00",
+          "interviewer": "Karan",
+          "status": "Completed",
+          "result": "Pass"
+        },
+        {
+          "type": "HR",
+          "start_ts": "2026-01-18 11:00",
+          "end_ts": "2026-01-18 11:30",
+          "interviewer": "AnitaHR",
+          "status": "Scheduled",
+          "result": null
+        }
+      ],
+      "history": [
+        { "stage": "Referred", "at": "2026-01-10 12:00", "details": { "note": "Candidate referred" } },
+        { "stage": "Aptitude Pending", "at": "2026-01-10 12:10", "details": { "email_sent": true } },
+        { "stage": "Aptitude Completed", "at": "2026-01-11 10:00", "details": { "passed": true } },
+        { "stage": "Technical Interview Scheduled", "at": "2026-01-12 09:30", "details": { "interviewer": "Karan", "start_ts": "2026-01-13 15:00", "end_ts": "2026-01-13 16:00" } },
+        { "stage": "Technical Interview Completed", "at": "2026-01-13 16:05", "details": { "result": "Pass" } },
+        { "stage": "HR Interview Scheduled", "at": "2026-01-15 09:00", "details": { "interviewer": "AnitaHR", "start_ts": "2026-01-18 11:00", "end_ts": "2026-01-18 11:30" } }
+      ]
+    },
+
+    "Kaju": {
+      "name": "Kaju",
+      "email": "kaju@example.com",
+      "role": "Unknown",
+      "status": "Aptitude Pending",
+      "pipeline_stage": 1,
+      "aptitude_mail_sent": true,
+      "leaves_left": 14,
+      "ctc": null,
+      "next_appraisal": null,
+      "interviews": [],
+      "history": [
+        { "stage": "Referred", "at": "2026-01-15 10:20", "details": { "note": "Candidate referred with role TBD" } },
+        { "stage": "Aptitude Pending", "at": "2026-01-15 10:22", "details": { "email_sent": true } }
+      ]
+    },
+
+    "Jaggu": {
+      "name": "Jaggu",
+      "email": "jaggu@example.com",
+      "role": "QA",
+      "status": "Selected",
+      "pipeline_stage": 8,
+      "aptitude_mail_sent": true,
+      "leaves_left": 14,
+      "ctc": null,
+      "next_appraisal": "2027-01-01",
+      "interviews": [
+        {
+          "type": "Technical",
+          "start_ts": "2026-01-05 14:00",
+          "end_ts": "2026-01-05 15:00",
+          "interviewer": "Priya",
+          "status": "Completed",
+          "result": "Pass"
+        },
+        {
+          "type": "HR",
+          "start_ts": "2026-01-07 11:00",
+          "end_ts": "2026-01-07 11:30",
+          "interviewer": "AnitaHR",
+          "status": "Completed",
+          "result": "Pass"
+        }
+      ],
+      "history": [
+        { "stage": "Referred", "at": "2025-12-28 10:00", "details": { "note": "Candidate referred" } },
+        { "stage": "Aptitude Pending", "at": "2025-12-28 10:05", "details": { "email_sent": true } },
+        { "stage": "Aptitude Completed", "at": "2025-12-30 09:30", "details": { "passed": true } },
+        { "stage": "Technical Interview Scheduled", "at": "2025-12-30 11:00", "details": { "interviewer": "Priya", "start_ts": "2026-01-05 14:00", "end_ts": "2026-01-05 15:00" } },
+        { "stage": "Technical Interview Completed", "at": "2026-01-05 15:05", "details": { "result": "Pass" } },
+        { "stage": "HR Interview Scheduled", "at": "2026-01-06 10:00", "details": { "interviewer": "AnitaHR", "start_ts": "2026-01-07 11:00", "end_ts": "2026-01-07 11:30" } },
+        { "stage": "HR Interview Completed", "at": "2026-01-07 11:35", "details": { "result": "Pass" } },
+        { "stage": "Selected", "at": "2026-01-07 12:00", "details": {} }
+      ]
+    },
+
+    "Anita": {
+      "name": "Anita",
+      "email": "anita.cand@example.com",
+      "role": "SDE",
+      "status": "Rejected",
+      "pipeline_stage": 9,
+      "aptitude_mail_sent": true,
+      "leaves_left": 14,
+      "ctc": null,
+      "next_appraisal": null,
+      "interviews": [],
+      "history": [
+        { "stage": "Referred", "at": "2026-01-02 10:00", "details": { "note": "Candidate referred" } },
+        { "stage": "Aptitude Pending", "at": "2026-01-02 10:10", "details": { "email_sent": true } },
+        { "stage": "Rejected", "at": "2026-01-03 09:15", "details": { "reason": "Aptitude failed" } }
+      ]
+    },
+
+    "Vivek": {
+      "name": "Vivek",
+      "email": "vivek@example.com",
+      "role": "SDE",
+      "status": "Offer Pending",
+      "pipeline_stage": 7,
+      "aptitude_mail_sent": true,
+      "leaves_left": 14,
+      "ctc": null,
+      "next_appraisal": null,
+      "interviews": [
+        {
+          "type": "Technical",
+          "start_ts": "2026-01-08 16:00",
+          "end_ts": "2026-01-08 17:00",
+          "interviewer": "Karan",
+          "status": "Completed",
+          "result": "Pass"
+        },
+        {
+          "type": "HR",
+          "start_ts": "2026-01-10 10:30",
+          "end_ts": "2026-01-10 11:00",
+          "interviewer": "AnitaHR",
+          "status": "Completed",
+          "result": "Pass"
+        }
+      ],
+      "history": [
+        { "stage": "Referred", "at": "2025-12-29 12:00", "details": { "note": "Candidate referred" } },
+        { "stage": "Aptitude Pending", "at": "2025-12-29 12:05", "details": { "email_sent": true } },
+        { "stage": "Aptitude Completed", "at": "2026-01-02 11:00", "details": { "passed": true } },
+        { "stage": "Technical Interview Scheduled", "at": "2026-01-03 09:30", "details": { "interviewer": "Karan", "start_ts": "2026-01-08 16:00", "end_ts": "2026-01-08 17:00" } },
+        { "stage": "Technical Interview Completed", "at": "2026-01-08 17:05", "details": { "result": "Pass" } },
+        { "stage": "HR Interview Scheduled", "at": "2026-01-09 10:00", "details": { "interviewer": "AnitaHR", "start_ts": "2026-01-10 10:30", "end_ts": "2026-01-10 11:00" } },
+        { "stage": "HR Interview Completed", "at": "2026-01-10 11:05", "details": { "result": "Pass" } },
+        { "stage": "Offer Pending", "at": "2026-01-10 12:00", "details": {} }
+      ]
+    }
+  },
+
+  "interviewers": [
+    { "name": "Priya",   "email": "priya@example.com",     "skill": "SDE" },
+    { "name": "Karan",   "email": "karan@example.com",     "skill": "SDE" },
+    { "name": "AnitaHR", "email": "anita.hr@example.com",  "skill": "HR" }
+  ]
+}
